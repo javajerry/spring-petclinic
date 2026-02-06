@@ -28,8 +28,6 @@ import java.util.Locale;
  * string representations for form binding. Unlike {@code PetTypeFormatter} which uses a
  * repository dependency to fetch pet types from the database, this formatter uses a
  * static list of US states since these don't change and don't need database storage.
- *
- * @author Enterprise Contact Team
  */
 @Component
 public class StateFormatter implements Formatter<String> {

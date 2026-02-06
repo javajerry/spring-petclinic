@@ -28,8 +28,6 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for {@link StateFormatter}
- *
- * @author Enterprise Contact Team
  */
 class StateFormatterTests {
 

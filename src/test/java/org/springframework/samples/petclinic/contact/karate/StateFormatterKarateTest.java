@@ -21,8 +21,6 @@ import com.intuit.karate.junit5.Karate;
 /**
  * Karate BDD test runner for
  * {@link org.springframework.samples.petclinic.contact.StateFormatter}
- *
- * @author Enterprise Contact Team
  */
 class StateFormatterKarateTest {
 
