@@ -32,8 +32,6 @@ import jakarta.validation.constraints.Pattern;
 
 /**
  * Simple JavaBean domain object representing an enterprise contact.
- *
- * @author Devin AI
  */
 @Entity
 @Table(name = "enterprise_contacts")

@@ -25,8 +25,6 @@ import jakarta.validation.constraints.Pattern;
 
 /**
  * Simple JavaBean domain object representing a business address.
- *
- * @author Devin AI
  */
 @Entity
 @Table(name = "business_addresses")

@@ -21,8 +21,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 /**
  * Repository class for {@link EnterpriseContact} domain objects.
- *
- * @author Devin AI
  */
 public interface EnterpriseContactRepository extends JpaRepository<EnterpriseContact, Integer> {
 

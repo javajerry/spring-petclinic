@@ -28,8 +28,6 @@ import org.springframework.transaction.annotation.Transactional;
 
 /**
  * Integration tests for {@link EnterpriseContactRepository}.
- *
- * @author Devin AI
  */
 @DataJpaTest
 @AutoConfigureTestDatabase(replace = Replace.NONE)

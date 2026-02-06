@@ -30,8 +30,6 @@ import jakarta.validation.Validator;
 
 /**
  * Tests for {@link EnterpriseContact} entity validation.
- *
- * @author Devin AI
  */
 class EnterpriseContactTests {
 

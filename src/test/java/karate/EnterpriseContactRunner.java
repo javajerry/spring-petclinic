@@ -19,8 +19,6 @@ import com.intuit.karate.junit5.Karate;
 
 /**
  * Karate BDD test runner for Enterprise Contact feature files.
- *
- * @author Devin AI
  */
 class EnterpriseContactRunner {
 

@@ -19,8 +19,6 @@ import com.intuit.karate.junit5.Karate;
 
 /**
  * Karate BDD test runner for all feature files.
- *
- * @author Devin AI
  */
 class KarateTests {
 
